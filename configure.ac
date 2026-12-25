@@ -17,9 +17,6 @@ AC_PROG_CXX
 AC_PROG_INSTALL
 LT_INIT
 
-dnl C++11 is now the default
-AX_CXX_COMPILE_STDCXX(11,,mandatory)
-
 AC_LANG([C++])
 
 AC_CHECK_TYPE([long long],
