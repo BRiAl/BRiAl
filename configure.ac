@@ -1,4 +1,4 @@
-AC_INIT([BRiAl],[1.2.15],[https://github.com/BRiAl/BRiAl/issues],,[https://github.com/BRiAl/BRiAl])
+AC_INIT([BRiAl],[1.2.16],[https://github.com/BRiAl/BRiAl/issues],,[https://github.com/BRiAl/BRiAl])
 
 AC_CONFIG_MACRO_DIRS([m4])
 AM_INIT_AUTOMAKE([foreign -Wall -Werror tar-ustar])
@@ -6,7 +6,7 @@ AM_PROG_AR
 
 LT_INIT
 LT_CURRENT=3
-LT_REVISION=7
+LT_REVISION=8
 LT_AGE=0
 AC_SUBST(LT_CURRENT)
 AC_SUBST(LT_REVISION)
