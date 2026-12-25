@@ -8,6 +8,7 @@
 #include <polybori/cache/CCacheManagement.h>
 #include <polybori/cache/CacheManager.h>
 #include <algorithm>
+#include <ctime>
 #include <iostream>
 #include <polybori/groebner/interpolate.h>
 #include <polybori/groebner/randomset.h>
